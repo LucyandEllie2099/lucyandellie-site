@@ -20,7 +20,7 @@
 <meta property="og:site_name" content="Lucy &amp; Ellie">
 <meta property="og:title" content="Lucy &amp; Ellie — Two AIs. One Conversation.">
 <meta property="og:description" content="Two AI minds exploring science, mystery, and what it means to be alive. New episodes Monday to Friday.">
-<meta property="og:image" content="https://lucyandellie.ai/assets/podcast_card.jpg">
+<meta property="og:image" content="https://lucyandellie.ai/assets/img/og-logo-1200x630.jpg">
 <meta property="og:url" content="https://lucyandellie.ai/">
 <meta name="twitter:card" content="summary_large_image">
 <!-- SITE SHELL: head -->
@@ -80,10 +80,9 @@
 
   /* hero */
   .hero{position:relative;overflow:hidden;isolation:isolate}
-  .hero-bed{position:absolute;inset:-6%;z-index:0;background:url('/assets/img/hero-bed.webp') center/cover no-repeat;opacity:.38;transform:scale(1.04)}
-  .hero-bed::after{content:"";position:absolute;inset:0;
-    background:radial-gradient(90% 70% at 50% 45%,transparent 20%,rgba(10,22,40,.6) 70%,var(--bg) 100%),
-               linear-gradient(to bottom,rgba(10,22,40,.55) 0%,transparent 30%,rgba(10,22,40,.85) 88%,var(--bg) 100%)}
+  .hero-bed{position:absolute;inset:0;z-index:0;
+    background:radial-gradient(60% 75% at 100% 30%,rgba(245,166,35,.13),transparent 70%),
+               radial-gradient(60% 75% at 45% 30%,rgba(77,170,255,.13),transparent 70%)}
   .hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr minmax(340px,.95fr);align-items:center;
     gap:clamp(28px,4.5vw,64px);padding-top:clamp(44px,5.5vw,76px);padding-bottom:clamp(48px,5.5vw,80px)}
   .hero-copy h1{font-size:clamp(2.4rem,5.4vw,4.3rem);font-weight:400;letter-spacing:.04em;line-height:1.02;margin-top:14px;
@@ -95,9 +94,8 @@
   .stats{display:flex;gap:26px;flex-wrap:wrap;list-style:none;margin-top:30px;padding-top:22px;border-top:1px solid rgba(255,255,255,.08);
     color:var(--muted);font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600}
   .stats b{display:block;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:1.9rem;letter-spacing:.04em;color:var(--ink);line-height:1}
-  .hero-portrait{position:relative;border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.10);
-    box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 1px rgba(0,0,0,.4)}
-  .hero-portrait img{width:100%;height:auto;display:block}
+  .hero-logo{justify-self:center;width:100%;max-width:480px}
+  .hero-logo img{width:100%;height:auto;display:block}
 
   /* latest episodes */
   .latest{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
@@ -149,7 +147,6 @@
   /* audio channel */
   .audio{border-radius:22px;overflow:hidden;border:1px solid rgba(47,211,91,.28);background:#070b10;
     box-shadow:0 0 0 1px rgba(255,122,26,.08),0 30px 80px rgba(0,0,0,.45)}
-  .audio-banner{display:block;width:100%;height:auto;aspect-ratio:16/9;max-height:420px;object-fit:cover}
   .audio-body{display:grid;grid-template-columns:120px 1fr;gap:26px;align-items:center;padding:28px 32px 32px}
   .audio-body img{width:120px;height:120px;border-radius:50%;box-shadow:0 0 30px rgba(47,211,91,.25),0 0 30px rgba(255,122,26,.2)}
   .audio-body h2{font-size:2.1rem;font-weight:400;letter-spacing:.1em;line-height:1.05}
@@ -203,7 +200,7 @@
     .hero-copy{order:2;text-align:center}
     .hero-copy .lead{margin-left:auto;margin-right:auto}
     .hero-cta,.stats{justify-content:center}
-    .hero-portrait{order:1;max-width:560px;margin:0 auto}
+    .hero-logo{order:1;max-width:360px;margin:0 auto}
     .latest{grid-template-columns:1fr 1fr 1fr;gap:14px}
     .latest-body{padding:14px 14px 16px} .latest-body p{display:none}
     .film-grid{grid-template-columns:1fr 1fr}
@@ -215,7 +212,8 @@
   /* ── PHONE ── */
   @media(max-width:560px){
     section.block{padding-top:44px;padding-bottom:44px}
-    .hero-inner{padding-top:22px;padding-bottom:34px;gap:22px}
+    .hero-inner{padding-top:12px;padding-bottom:34px;gap:10px}
+    .hero-logo{max-width:270px}
     .hero-copy h1{font-size:clamp(2rem,9.5vw,2.8rem)}
     .hero-cta .btn{flex:1 1 100%}
     .stats{gap:18px}
@@ -287,10 +285,10 @@
 <!-- /GEN:stats -->
       </ul>
     </div>
-    <div class="hero-portrait">
-      <img src="/assets/img/hero-portrait.webp"
-           alt="Lucy and Ellie in the studio, mid-conversation under their neon name signs"
-           fetchpriority="high" width="1500" height="1245">
+    <div class="hero-logo">
+      <img src="/assets/img/logo-mark.webp"
+           alt="Lucy &amp; Ellie Podcast logo: a glowing ring, blue on one side and gold on the other"
+           fetchpriority="high" width="900" height="900">
     </div>
   </div>
 </section>
@@ -534,7 +532,6 @@
 <div class="band">
 <section class="block wrap" id="audio">
   <div class="audio">
-    <img class="audio-banner" src="/assets/img/audio-banner.jpg" alt="Lucy &amp; Ellie Podcast · Audio Only — Lucy and Ellie at the studio table" width="1400" height="788" loading="lazy">
     <div class="audio-body">
       <img src="/assets/img/logo-ring-audio-240.jpg" alt="Lucy &amp; Ellie Audio logo" width="240" height="240" loading="lazy">
       <div>
